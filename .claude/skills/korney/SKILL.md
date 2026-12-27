@@ -12,7 +12,7 @@ description: >
   marketing copy, articles, social posts, general proofreading, or document, legal,
   or literary translation unless the user explicitly asks to apply UX-writing principles.
 metadata:
-  version: "2.0"
+  version: "2.1"
   languages: "ru, en"
 ---
 
